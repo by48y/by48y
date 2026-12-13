@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**by48y/by48y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Aby Amanullah
 
-Here are some ideas to get you started:
+**Web Developer · Mahasiswa Politeknik Caltex Riau**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Membangun aplikasi web yang bermanfaat, dari ide hingga implementasi.*
+
+[Portofolio](https://by48y-p3r-portfolio.vercel.app/) · [GitHub](https://github.com/by48y)
+
+</div>
+
+---
+
+## Tentang Saya
+
+Saya adalah mahasiswa Politeknik Caltex Riau yang tertarik pada pengembangan aplikasi web dan pemecahan masalah melalui teknologi. Saya senang mempelajari hal baru dan mengubah ide menjadi produk digital yang mudah digunakan.
+
+## Proyek Pilihan
+
+### [BiteSavr](https://github.com/by48y/BiteSavr)
+Platform untuk membantu hotel, restoran, kafe, dan bakery menjual makanan surplus dengan harga terjangkau sekaligus mengurangi limbah pangan. Dibangun menggunakan Laravel, PHP, dan MySQL.
+
+## Teknologi
+
+`Laravel` · `PHP` · `MySQL` · `JavaScript` · `Web Development`
+
+---
+
+Terbuka untuk belajar, kolaborasi, dan kesempatan mengembangkan produk digital bersama.
