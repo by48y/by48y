@@ -52,7 +52,7 @@ My personal portfolio. [See it live](https://by48y-p3r-portfolio.vercel.app/).
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=by48y&show_icons=true&theme=tokyonight&bg_color=0b1437&title_color=27e0ff&text_color=dbeafe&icon_color=3b82f6&hide_border=true&border_radius=12" alt="GitHub stats" />
 <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=by48y&layout=compact&theme=tokyonight&bg_color=0b1437&title_color=27e0ff&text_color=dbeafe&icon_color=3b82f6&hide_border=true&border_radius=12" alt="Top languages" />
 <img src="https://streak-stats.demolab.com/?user=by48y&hide_border=true&background=0B1437&ring=27E0FF&fire=3B82F6&currStreakNum=DBEAFE&currStreakLabel=27E0FF&sideNums=DBEAFE&sideLabels=DBEAFE&dates=7DA2D9" alt="GitHub streak" />
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=by48y&bg_color=0b1437&color=dbeafe&line=27e0ff&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=by48y&bg_color=0b1437&color=dbeafe&line=27e0ff&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
 </div>
 
 <img width="100%" src="./assets/divider.svg" alt="" />
