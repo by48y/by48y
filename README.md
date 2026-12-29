@@ -41,7 +41,7 @@ A web app for selling discounted surplus food and distributing food donations fr
 
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
 
-### 🎨 [p3r-portfolio](https://github.com/by48y/p3r-portfolio)
+### 🎨 [aby-portfolio](https://github.com/by48y/aby-portfolio)
 My personal portfolio. [See it live](https://by48y-p3r-portfolio.vercel.app/).
 
 <img width="100%" src="./assets/divider.svg" alt="" />
